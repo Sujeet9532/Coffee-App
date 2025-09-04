@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/baseline_home_24"
+        android:id="@+id/coffee_home"
+        android:title="Home"/>
+    <item android:icon="@drawable/baseline_search_24"
+        android:id="@+id/coffee_search"
+        android:title="Home"/>
+    <item android:icon="@drawable/baseline_favorite_24"
+        android:id="@+id/coffee_lick"
+        android:title="Home"/>
+    <item android:icon="@drawable/baseline_person_24"
+        android:id="@+id/coffee_profile"
+        android:title="Home"/>
+  
+</menu>

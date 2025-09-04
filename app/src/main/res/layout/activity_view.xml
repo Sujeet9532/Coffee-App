@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ViewActivity">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/imageview"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/second"/>
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Title"
+                android:layout_marginTop="20dp"
+                android:layout_marginLeft="10dp"
+                android:textSize="25dp"
+                android:textStyle="bold"
+                android:layout_below="@+id/imageview"/>
+            <TextView
+                android:id="@+id/second_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="Second Title"
+                android:textSize="20dp"
+                android:layout_below="@+id/title"/>
+
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/second_title"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="10dp"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:text="Description"/>
+            <TextView
+                android:id="@+id/text_dec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_below="@+id/description"
+                android:textSize="16dp"
+                android:scrollHorizontally="false"
+                android:ellipsize="none"
+                android:inputType="textMultiLine"
+                android:layout_marginHorizontal="10dp"
+                android:text="A cappuccino is an approximately 150 ml (5 oz)
+beverage, with 25 ml of espresso coffee and
+ 85ml of fresh milk the fo"/>
+            <TextView
+                android:id="@+id/text_Size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Size"
+                android:textSize="25dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:layout_marginLeft="10dp"
+                android:layout_below="@+id/text_dec"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text_Size"
+                android:layout_marginTop="20dp"
+                android:weightSum="3">
+                <TextView
+                    android:id="@+id/btn_s"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="15dp"
+                    android:padding="15dp"
+                    android:textSize="18dp"
+                    android:gravity="center"
+                    android:background="@drawable/text_select"
+                    android:text="S"/>
+                <TextView
+                    android:id="@+id/btn_l"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="15dp"
+                    android:padding="15dp"
+                    android:textSize="18dp"
+                    android:gravity="center"
+                    android:background="@drawable/text_select"
+                    android:text="L"/>
+                <TextView
+                    android:id="@+id/btn_m"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="15dp"
+                    android:padding="15dp"
+                    android:textSize="18dp"
+                    android:gravity="center"
+                    android:background="@drawable/text_select"
+                    android:text="M"/>
+            </LinearLayout>
+
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:padding="10dp"
+        android:layout_alignParentBottom="true">
+        <TextView
+            android:id="@+id/text_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18dp"
+            android:text="Price"/>
+        <TextView
+            android:id="@+id/text_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/baseline_currency_rupee_24"
+            android:text="345.00"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginLeft="4dp"
+            android:layout_below="@+id/text_price"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/text_value"
+            android:text="BUY Now"
+            android:padding="12dp"
+            android:backgroundTint="@color/yellow"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+
+
+
+</RelativeLayout>
